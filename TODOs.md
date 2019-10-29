@@ -1,1 +1,2 @@
-- [ ] Add support for custom headers 
+- [ ] Add support for custom headers
+- [ ] Add support for managing payload
